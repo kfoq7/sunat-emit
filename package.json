@@ -1,0 +1,42 @@
+{
+  "name": "emitir-facturacion",
+  "version": "2.0.0",
+  "description": "Sistema completo de facturación electrónica con NubeFact - Soporta Facturas, Boletas, Notas de Crédito/Débito",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "engines": {
+    "node": ">=16.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@8.15.0",
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "start": "node dist/ejemplos.js",
+    "dev": "pnpm build && pnpm start",
+    "clean": "rm -rf dist",
+    "lint": "tsc --noEmit",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "nubefact",
+    "facturacion",
+    "facturacion-electronica",
+    "peru",
+    "sunat",
+    "boletas",
+    "facturas",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.19",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "axios": "^1.6.7",
+    "dotenv": "^16.4.4",
+    "zod": "^3.22.4"
+  }
+}
